@@ -15,9 +15,9 @@ OSCC allows developers to:
 
 Control commands are issued to the vehicle component ECUs via the steering wheel torque sensor, throttle position sensor, and brake position sensor. (Because the petrol Kia Soul isn’t brake by-wire capable, an auxiliary actuator is added to enable braking.) This low-level interface means that OSCC offers full-range control of the vehicle without altering the factory safety-case, spoofing CAN messages, or hacking ADAS features.
 
-Although we currently support only the 2014+ Kia Soul (conventional) and Kia Soul EV, the API and firmware have been designed to make it relatively easy to add functionality to any by-wire, OBD-II capable vehicle. Additionally, the separation between API and firmware means it's easier to modify and test parts of your program without having to update the flashed OSCC modules.
+We currently support the Kia Soul Petrol, Kia Soul EV, and the Kia Niro.  The API and firmware have been designed to make it relatively easy to add functionality to any by-wire, OBD-II capable vehicle. Additionally, the separation between API and firmware means it's easier to modify and test parts of your program without having to update the flashed OSCC modules.
 
 
 # Safety
 
-"The autonomous operation of vehicles is inherently dangerous, which may of course subject participants to the potential risk of property loss, damage and personal injury. Like any open source project, OSCC requires skill and thoughtfulness in its use and application. There are no warranties made regarding OSCC’s hardware or software designs or OSCC’s correctness, accuracy or reliability.  If you use OSCC or derivative software in road testing or other activities, you do so at your own risk, and you assume responsibility for the results of use."
+The autonomous operation of vehicles is inherently dangerous, which may of course subject participants to the potential risk of property loss, damage and personal injury. Like any open source project, OSCC requires skill and thoughtfulness in its use and application. There are no warranties made regarding OSCC’s hardware or software designs or OSCC’s correctness, accuracy or reliability.  If you use OSCC or derivative software in road testing or other activities, you do so at your own risk, and you assume responsibility for the results of use.
