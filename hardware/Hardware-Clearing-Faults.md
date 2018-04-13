@@ -2,7 +2,7 @@
 
 ## Soft Faults
 
-Typically, faults on the Kia are caused by the vehicle's native systems detecting abnormal operation of the vehicle. Most of these faults can be solved by fixing the issue that caused the car to think it was in an abnormal state, then restarting the vehicle. The most common cause of these "soft faults" is just forgetting to turn on the OSCC modules before turning on the car. Other less common causes are loose connections between the OSCC modules and the vehicle's native modules that they control (or spoof).
+Typically, faults on the Kia are caused by the vehicle's native systems detecting abnormal operation of the vehicle. Most of these faults can be solved by fixing the issue that caused the car to think it was in an abnormal state, then restarting the vehicle. The most common cause of these "soft faults" is just forgetting to plug in the OSCC's connectors before turning on the car. Other less common causes are loose crimps between the OSCC modules and the vehicle's native modules that they control (or spoof).
 
 ## Hard Faults
 
